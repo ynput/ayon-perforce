@@ -1,7 +1,7 @@
 """Package declaring addon version."""
 name = "perforce"
 title = "Perforce"
-version = "0.1.0"
+version = "0.1.1-dev"
 client_dir = "ayon_perforce"
 
 ayon_required_addons = {
